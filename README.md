@@ -3,7 +3,7 @@
 A private, real-time bookmark manager built with Next.js, Supabase, and Tailwind CSS.
 
 ## Live URL
-https://your-app.vercel.app
+https://smart-bookmarks-two-brown.vercel.app
 
 ## GitHub
 https://github.com/sanjayn2102/smart-bookmarks
