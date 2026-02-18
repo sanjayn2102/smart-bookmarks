@@ -104,7 +104,7 @@ This was a valuable lesson — RLS is powerful but silently blocks everything un
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/yourusername/smart-bookmarks.git
+git clone https://github.com/sanjayn2102/smart-bookmarks.git
 cd smart-bookmarks
 ```
 
